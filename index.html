@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Chat</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    body {
+      background-color: #0b141a;
+      background-image: radial-gradient(#1f2c34 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container {
+      width: 100%;
+      max-width: 390px;
+      text-align: center;
+    }
+    .profile-wrapper {
+      position: relative;
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 24px;
+    }
+    .profile-circle {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid #25d366;
+      background: linear-gradient(135deg, #128c7e, #25d366);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.25);
+    }
+    .profile-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .profile-placeholder {
+      font-size: 48px;
+      font-weight: bold;
+      color: #ffffff;
+    }
+    .badge {
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111b21;
+      border: 2px solid #25d366;
+      border-radius: 20px;
+      padding: 4px 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+    .badge-dot {
+      width: 10px;
+      height: 10px;
+      background: #25d366;
+      border-radius: 50%;
+    }
+    .badge-text {
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 13px;
+      color: #8696a0;
+      margin-bottom: 28px;
+    }
+    .btn-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .action-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(90deg, #25d366, #1ebe5d);
+      color: #052e16;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.3);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .action-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+    .icon-circle {
+      width: 36px;
+      height: 36px;
+      background: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #128c7e;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .arrow-circle {
+      width: 30px;
+      height: 30px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #128c7e;
+      font-size: 16px;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    .footer-note {
+      margin-top: 28px;
+      font-size: 11px;
+      color: #667781;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile-wrapper">
+      <div class="profile-circle">
+        <!-- Replace the div below with <img src="avatar.jpg" alt="Profile"> if you want a custom photo -->
+        <div class="profile-placeholder">💬</div>
+      </div>
+      <div class="badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Private Chat</span>
+      </div>
+    </div>
+
+    <div class="title">Private Chat</div>
+    <div class="subtitle">Tap any button below to continue</div>
+
+    <div class="btn-list">
+      <!-- Replace YOUR_ADSTERRA_DIRECT_LINK_HERE with your actual Adsterra Direct Link -->
+      <a class="action-btn" href="YOUR_ADSTERRA_DIRECT_LINK_HERE" rel="nofollow noopener">
+        <span class="icon-circle">✉️</span>
+        <span>OPEN</span>
+        <span class="arrow-circle">›</span>
+      </a>
+
+      <a class="action-btn" href="YOUR_ADSTERRA_DIRECT_LINK_HERE" rel="nofollow noopener">
+        <span class="icon-circle">📹</span>
+        <span>NEXT</span>
+        <span class="arrow-circle">›</span>
+      </a>
+
+      <a class="action-btn" href="YOUR_ADSTERRA_DIRECT_LINK_HERE" rel="nofollow noopener">
+        <span class="icon-circle">👁️</span>
+        <span>GET IT / VIEW</span>
+        <span class="arrow-circle">›</span>
+      </a>
+    </div>
+
+    <div class="footer-note">Tap to proceed to external link</div>
+  </div>
+</body>
+</html>
